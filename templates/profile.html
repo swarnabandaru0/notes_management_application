@@ -1,0 +1,81 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="d-flex align-items-center justify-content-between flex-wrap gap-2 mb-4">
+  <div>
+    <h1 class="page-title">My Profile</h1>
+    <p class="page-subtitle"></p>
+  </div>
+  
+  
+</div>
+
+<div class="row justify-content-center">
+  <div class="col-md-8 col-lg-6">
+    <div class="card p-4">
+
+      <!-- PROFILE FORM (SINGLE FORM ) -->
+      <form method="POST" enctype="multipart/form-data">
+
+        <!-- Photo + Info -->
+        <div class="d-flex align-items-center gap-4 mb-4 pb-3"
+             style="border-bottom:1px solid #eee;">
+
+          <!-- Profile Image -->
+          <div style="position:relative;">
+
+            {% if user.profile_pic %}
+              <img id="profilePreview"
+                     src="{{ url_for('static', filename='uploads/' + user.profile_pic) }}"
+                   style="width:80px;height:80px;border-radius:50%;object-fit:cover;">
+            {% else %}
+              <div id="profilePreview"
+                   style="width:80px;height:80px;border-radius:50%;
+                          background:#4f46e5;color:#fff;
+                          display:flex;align-items:center;justify-content:center;
+                          font-size:28px;font-weight:bold;">
+                {{ user.username[0]|upper }}
+              </div>
+            {% endif %}
+
+            <!-- Upload Button -->
+            <label for="photoInput"
+                   style="position:absolute;bottom:0;right:0;
+                          background:#4f46e5;color:white;
+                          border-radius:50%;padding:6px;cursor:pointer;">
+              📷
+            </label>
+
+            <input type="file" name="profile_pic" id="photoInput"
+                   accept="image/*" style="display:none;"
+                   onchange="previewPhoto(this)">
+
+          </div>
+
+        
+        </div>
+
+        <!-- Username -->
+<div class="mb-3">
+  <input type="text" name="name"
+         value="{{ user.username }}" class="form-control" required>
+</div>
+
+<!-- Email -->
+<div class="mb-4">
+  <input type="email" name="email"
+         value="{{ user.email }}" class="form-control" required>
+</div>
+
+<!-- Submit -->
+<button class="btn btn-primary w-100" type="submit">
+  💾 Save Changes
+</button>
+      </form> <br>
+        <a href="{{ url_for('viewall') }}" class="btn btn-secondary btn-sm">
+    ← Back</a>
+    </div>
+  </div>
+</div>
+
+{% endblock %}

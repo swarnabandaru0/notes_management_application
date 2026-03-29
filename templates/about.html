@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+
+<div class="container">
+    <div class="about-container">
+
+        <!-- Title -->
+        <h2 class="about-title">About Our Application</h2>
+
+        <!-- Card -->
+        <div class="about-card">
+
+            <p class="about-text">
+                The <strong>Notes Management System</strong> is a simple and efficient web application 
+                designed to help users create, manage, and organize their notes securely. 
+                This platform allows users to store important information in a structured way 
+                and access it anytime.
+            </p>
+
+            <p class="about-text">
+                Our goal is to provide a clean, user-friendly interface with essential features 
+                such as user authentication, note creation, editing, and deletion. The system 
+                ensures that each user's data is private and secure.
+            </p>
+
+            <!-- Features -->
+            <h4 class="about-subtitle">Key Features</h4>
+            <ul class="about-list">
+                <li>🔐 Secure Login & Registration</li>
+                <li>📝 Create, Update & Delete Notes</li>
+                <li>👤 Personal User Dashboard</li>
+                <li>📱 Responsive Design (Mobile Friendly)</li>
+                <li>⚡ Fast & Lightweight Application</li>
+            </ul>
+
+            <!-- Tech Stack -->
+            <h4 class="about-subtitle">Technologies Used</h4>
+            <ul class="about-list">
+                <li>Python (Flask Framework)</li>
+                <li>SQLite / MySQL Database</li>
+                <li>HTML, CSS (Custom Styling)</li>
+                <li>Bootstrap (Optional)</li>
+            </ul>
+
+            <!-- Footer Note -->
+            <p class="about-footer">
+                This project is built for learning and practical implementation of 
+                full-stack web development concepts.
+            </p>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}

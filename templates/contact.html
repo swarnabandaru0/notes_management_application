@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Contact{% endblock %}
+
+{% block content %}
+
+<div class="contact-wrapper">
+
+    <h1>Contact Us</h1>
+
+    <h3 class="section-title">Get in Touch</h3>
+
+    <p><strong>Email:</strong> swarnabandaru100223@gmail.com</p>
+    <p><strong>Phone:</strong> +91 9876543210</p>
+    <p><strong>Address:</strong> Hyderabad, India</p>
+
+    <hr>
+
+    <h3 class="section-title">📩 Send a Message</h3>
+
+    <form method="POST" class="contact-form">
+
+        <label>Your Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required>
+
+        <label>Your Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Message</label>
+        <textarea name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <div class="btn-group">
+            <button type="submit" class="btn-submit">Send Message</button>
+            <button type="reset" class="btn-clear">Clear</button>
+        </div>
+
+    </form>
+
+</div>
+
+{% endblock %}

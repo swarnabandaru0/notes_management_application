@@ -1,0 +1,215 @@
+/* style.css - small customizations */
+body {
+  background-color: #f7fafc;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+
+
+footer {
+  font-size: 0.9rem;
+}
+footer strong {
+  color: #ffc107; /* Gold highlight for your name */
+}
+
+
+.navbar .nav-link {
+    background-color: #22c55e;
+    color: white !important;
+    margin-left: 10px;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+/* Hover */
+.navbar .nav-link:hover {
+    background-color: #16a34a;
+}
+
+/* ================= CONTACT PAGE ================= */
+
+.contact-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.contact-title {
+    font-size: 28px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.contact-subtitle {
+    color: #6b7280;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Card */
+.contact-card {
+    max-width: 420px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* Form spacing */
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+/* Button full width */
+.btn-block {
+    width: 100%;
+}
+
+/* Info section */
+.contact-info {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #374151;
+}
+
+
+/* ===== CONTACT PAGE SIMPLE CLEAN ===== */
+/* ===== CONTACT PAGE (LEFT ALIGNED CLEAN UI) ===== */
+
+.contact-wrapper {
+    max-width: 500px;
+    margin: 20px 0 20px 20px;   /* 🔥 left aligned */
+    padding: 20px;
+    text-align: left;
+}
+
+/* Heading */
+.contact-wrapper h1 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Section titles */
+.section-title {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* Contact details */
+.contact-wrapper p {
+    font-size: 15px;
+    margin: 6px 0;
+    color: #333;
+}
+
+/* Divider */
+.contact-wrapper hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* ===== FORM ===== */
+.contact-form label {
+    display: block;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Inputs */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+/* Focus effect */
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #4f46e5;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(79,70,229,0.1);
+}
+
+/* ===== BUTTONS ===== */
+.btn-group {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Send button */
+.btn-submit {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: #1e40af;
+}
+
+/* Clear button */
+.btn-clear {
+    background: #e5e7eb;
+    color: #111;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-clear:hover {
+    background: #d1d5db;
+}
+
+/* ===== MOBILE FIX ===== */
+@media (max-width: 600px) {
+    .contact-wrapper {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .btn-group {
+        flex-direction: column;
+    }
+
+    .btn-submit,
+    .btn-clear {
+        width: 100%;
+    }
+}
+
+.container {
+    display: block !important;
+}
+
+.card {
+    border: none;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    transition: 0.3s;
+}
